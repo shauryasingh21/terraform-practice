@@ -1,0 +1,5 @@
+environment     = "dev"
+aws_region      = "ap-south-1"
+project_name    = "microservices"
+container_image = "ACCOUNT_ID.dkr.ecr.ap-south-1.amazonaws.com/app:latest"
+db_username     = "appuser"
